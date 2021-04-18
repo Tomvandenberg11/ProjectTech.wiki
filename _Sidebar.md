@@ -5,4 +5,4 @@
 * [Interface](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#job-stories)
 
 ## Meta
-* [Research] (https://github.com/Tomvandenberg11/ProjectTech/wiki/Research)
+* [Research](https://github.com/Tomvandenberg11/ProjectTech/wiki/Research)
