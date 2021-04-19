@@ -1,5 +1,5 @@
 ## Job Stories
-###Vakantie matcher
+### Vakantie matcher
 
 * Als gebruiker wil ik mijn vakantie kunnen plannen, zodat ik weet welke data beschikbaar zijn.
 * Als gebruiker wil ik mijn ideale vakantie uitzoeken naar mijn voorkeuren, zodat ik weet welke vakantie het beste bij mij past.
