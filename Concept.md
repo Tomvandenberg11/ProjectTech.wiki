@@ -22,7 +22,8 @@ Ik heb besloten om te gaan voor de tweede optie.
 De app is voornamelijk bedoelt voor mensen die graag op vakantie willen, maar wel eens iets anders willen dan hen gebruikelijke jaarlijkse bestemming. Met behulp van de app kunnen deze mensen achter hun ideale vakantiebestemming komen.
 
 ## Interface 
-
+![Wireframe 1](wireframe1.png "Wireframe 1")
+![Wireframe 2](wireframe2.png "Wireframe 2")
 
 
 
