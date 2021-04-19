@@ -1,11 +1,12 @@
 ## Job Stories
+###Vakantie matcher
 
-* Als gebruiker wil ik mijn persoonlijke muziekgenre kunnen bepalen, zodat ik weet naar welke soort muziek ik moet zoeken.
-* Als gebruiker wil ik mijn gamevoorkeuren bepalen, zodat ik weet welke game het beste bij mij past.
-* Als gebruiker wil ik mijn benodigde specificaties voor een laptop kunnen selecteren, zodat ik weet welke laptop bij mijn wensen past.
-* Als gebruiker wil ik mijn voorkeuren doorgeven van wat ik leuk vind om te doen op vakantie, zodat ik kan zien waar ik de volgende keer het beste op vakantie kan gaan.
+* Als gebruiker wil ik mijn vakantie kunnen plannen, zodat ik weet welke data beschikbaar zijn.
+* Als gebruiker wil ik mijn ideale vakantie uitzoeken naar mijn voorkeuren, zodat ik weet welke vakantie het beste bij mij past.
+* Als gebruiker wil ik kunnen inloggen, zodat mijn voorkeuren opgeslagen kunnen worden.
+* Als gebruiker wil ik mijn voorkeuren doorgeven aan een werknemer, zodat we samen kunnen uitzoeken welke vakantiebestemming het beste bij mij past.
 
-Ik heb besloten om de vierde optie uit te gaan werken voor dit project. 
+Ik heb besloten om te gaan voor de tweede optie.
 
 ## Requirements
 
