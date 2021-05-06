@@ -1,9 +1,28 @@
-## Concept
+## Concept 🎨
 * [Job Stories](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#requirements)
 * [Concept and audience](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#concept-and-audience)
 * [Interface](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#interface)
 * [Codeplan](https://github.com/Tomvandenberg11/ProjectTech/wiki/Codeplan)
+* Design and Styling
 
-## Meta
+##Configuration ⚙️
+* Version Control
+* [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Editor)
+* Command Line
+* Coding standards
+* Linters
+* Deployment
+
+##Server side 👨🏻‍🔧
+* Templating Engine
+* Database structure
+
+## Client side 👨🏻‍💻
+* Javascript concepts
+* Component
+
+## Meta 👌🏼
+* Feedback
+* Progress
 * [Research](https://github.com/Tomvandenberg11/ProjectTech/wiki/Research)
