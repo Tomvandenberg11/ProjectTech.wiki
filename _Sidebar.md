@@ -6,7 +6,7 @@
 * [Codeplan](https://github.com/Tomvandenberg11/ProjectTech/wiki/Codeplan)
 * Design and Styling
 
-##Configuration ⚙️
+## Configuration ⚙️
 * Version Control
 * [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Editor)
 * Command Line
@@ -14,7 +14,7 @@
 * Linters
 * Deployment
 
-##Server side 👨🏻‍🔧
+## Server side 👨🏻‍🔧
 * Templating Engine
 * Database structure
 
