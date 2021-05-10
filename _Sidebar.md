@@ -11,7 +11,7 @@
 * [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Editor)
 * Command Line
 * Coding standards
-* Linters
+* [Linters](https://github.com/Tomvandenberg11/ProjectTech/wiki/Linters)
 * Deployment
 
 ## Server side 👨🏻‍🔧

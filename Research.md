@@ -13,4 +13,5 @@
 - https://www.mongodb.com/blog/post/quick-start-nodejs-mongodb--how-to-get-connected-to-your-database
 - https://stackoverflow.com/questions/57895175/server-discovery-and-monitoring-engine-is-deprecated
 - https://mongoosejs.com/
--https://www.npmjs.com/package/dotenv
+- https://www.npmjs.com/package/dotenv
+ - https://www.npmjs.com/package/node-sass
