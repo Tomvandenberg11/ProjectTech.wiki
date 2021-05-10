@@ -1,0 +1,1 @@
+Voor de computer maakt het niet uit hoe de code eruit ziet, maar als code wordt gebruikt door meerdere developers is het belangrijk dat de code er netjes uit ziet en makkelijk leesbaar is. 
