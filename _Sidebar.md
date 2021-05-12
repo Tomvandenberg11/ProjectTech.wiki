@@ -8,9 +8,9 @@
 
 ## Configuration ⚙️
 * Version Control
-* [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Editor)
+* [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Text-Editor)
 * Command Line
-* Coding standards
+* [Coding Standards](https://github.com/Tomvandenberg11/ProjectTech/wiki/Coding-Standards)
 * [Linters](https://github.com/Tomvandenberg11/ProjectTech/wiki/Linters)
 * Deployment
 
