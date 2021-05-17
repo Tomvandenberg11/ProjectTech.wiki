@@ -7,12 +7,12 @@
 * Design and Styling
 
 ## Configuration ⚙️
-* Version Control
+* [Version Control](https://github.com/Tomvandenberg11/ProjectTech/wiki/Version-Control)
 * [Text Editor](https://github.com/Tomvandenberg11/ProjectTech/wiki/Text-Editor)
 * Command Line
 * [Coding Standards](https://github.com/Tomvandenberg11/ProjectTech/wiki/Coding-Standards)
 * [Linters](https://github.com/Tomvandenberg11/ProjectTech/wiki/Linters)
-* Deployment
+* [Deployment](https://github.com/Tomvandenberg11/ProjectTech/wiki/Deployment)
 
 ## Server side 👨🏻‍🔧
 * Templating Engine
