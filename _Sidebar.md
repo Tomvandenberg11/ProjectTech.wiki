@@ -1,3 +1,5 @@
+[Home](https://github.com/Tomvandenberg11/ProjectTech/)
+
 ## Concept 🎨
 * [Job Stories](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#job-stories)
 * [Requirements](https://github.com/Tomvandenberg11/ProjectTech/wiki/Concept#requirements)
@@ -19,7 +21,7 @@
 * Database structure
 
 ## Client side 👨🏻‍💻
-* Javascript concepts
+* [JavaScript Concepts](https://github.com/Tomvandenberg11/ProjectTech/wiki/JavaScript-Concepts)
 * Component
 
 ## Meta 👌🏼
