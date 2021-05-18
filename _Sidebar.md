@@ -18,7 +18,7 @@
 
 ## Server side 👨🏻‍🔧
 * [Templating Engine](https://github.com/Tomvandenberg11/ProjectTech/wiki/Templating-Engine)
-* [Database Structure](https://github.com/Tomvandenberg11/ProjectTech/wiki/Database-Structure)
+* [Database Structure](https://github.com/Tomvandenberg11/ProjectTech/wiki/Database)
 
 ## Client side 👨🏻‍💻
 * [JavaScript Concepts](https://github.com/Tomvandenberg11/ProjectTech/wiki/JavaScript-Concepts)
