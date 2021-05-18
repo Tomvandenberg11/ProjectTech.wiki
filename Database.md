@@ -4,7 +4,8 @@ gebruiker heeft en een collection is een verzameling van data dat bij elkaar hoo
 
 Bij TraveBuddy ziet een collection er als volgt uit:
 
-| Key | Content |
+| Key      | Content |
+| ----------- | ----------- |
 | _id | ObjectId |
 | country | 'france' |
 | capital | 'paris' |
