@@ -4,11 +4,18 @@ gebruiker heeft en een collection is een verzameling van data dat bij elkaar hoo
 
 Bij TraveBuddy ziet een collection er als volgt uit:
 
-_id | ObjectId
-country | 'france'
-capital | 'paris'
-image | imageLink
-days | 4
-type | 'citytrip'
-likes | 20
-liked | false
+| _id | ObjectId |
+| :---: | :---: |
+| country | 'france' |
+| :---: | :---: |
+| capital | 'paris' |
+| :---: | :---: |
+| image | imageLink |
+| :---: | :---: |
+| days | 4 |
+| :---: | :---: |
+| type | 'citytrip' |
+| :---: | :---: |
+| likes | 20 |
+| :---: | :---: |
+| liked | false |
