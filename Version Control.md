@@ -15,3 +15,7 @@ Git heeft meerdere fases waaruit de versie zich kan bevinden, namelijk:
 - Gestaged, in deze fase is de versie lokaal opgeslagen, maar nog niet naar GitHub verstuurd
 
 ![Workflow](workflow.png "Workflow")
+
+## Bronnen
+- Atlassian. (z.d.). What is version control | Atlassian Git Tutorial. Geraadpleegd op 1 mei 2021, van https://www.atlassian.com/git/tutorials/what-is-version-control
+- [GitHub Workflow]. (z.d.). wp.com. https://i2.wp.com/build5nines.com/wp-content/uploads/2018/01/GitHub-Flow.png

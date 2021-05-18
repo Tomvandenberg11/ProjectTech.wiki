@@ -5,3 +5,6 @@ De linter die ik gebruik is ESLint. Deze linter zit wordt gesupport door mijn ed
 Om de linter in het gewenste project te installeren moet de volgende command uitgevoerd worden in de terminal:
 
 `npm install eslint`
+
+## Bronnen
+- ESLint | WebStorm. (z.d.). WebStorm Help. Geraadpleegd op 10 mei 2021, van https://www.jetbrains.com/help/webstorm/eslint.html

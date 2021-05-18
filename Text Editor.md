@@ -19,3 +19,6 @@ Plug-ins zijn packages in een editor die ervoor zorgen dat het coderen een stuk 
 * Rainbow Brackets, hiermee kan de gebruiker makkelijk zien welke stukke code bij elkaar horen, door middel van het maken van kleuren combinaties.
 * Key promoter, hiermee worden keyboard shortcuts weergegeven als er met de muis ergens op wordt geklikt.
 * Nyan Progress bar, hiermee wordt de progress bars in WebStorm gevormd naar het Nyan Cat thema.
+
+## Bronnen
+- WebStorm: The Smartest JavaScript IDE by. (2020, 25 augustus). JetBrains. https://www.jetbrains.com/webstorm/

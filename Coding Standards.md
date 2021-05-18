@@ -32,5 +32,5 @@ const contact-title = document.querySelector('h1')
 Ook is het belangrijk om consistent te zijn met de namen van de functies en variabelen. Gebruik bijvoorbeeld altijd camelCase als dit gebruikt 
 wordt door andere developers. 
 
-Research:
-- [Clean Code JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
+## Bronnen
+- McDermott, R. (z.d.). ryanmcdermott/clean-code-javascript. GitHub. Geraadpleegd op 18 mei 2021, van https://github.com/ryanmcdermott/clean-code-javascript
