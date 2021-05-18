@@ -27,6 +27,3 @@
 * [Context](https://github.com/Tomvandenberg11/ProjectTech/wiki/JavaScript-Concepts#Context) 
 * [Hoisting](https://github.com/Tomvandenberg11/ProjectTech/wiki/JavaScript-Concepts#Hoisting) 
 * [Closure](https://github.com/Tomvandenberg11/ProjectTech/wiki/JavaScript-Concepts#Closure) 
-
-## Meta 👌🏼
-* [Research](https://github.com/Tomvandenberg11/ProjectTech/wiki/Research)
