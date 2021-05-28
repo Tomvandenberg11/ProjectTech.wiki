@@ -1,7 +1,21 @@
 Een text editor is een programma waarbij code kan worden geschreven. Text editors maken het gemakkelijker voor gebruikers om code te schrijven. Veel verschillende talen en prorgamma's hebben hun eigen instellingen, die met behulp van de text editor gemakkelijker worden gemaakt.
 
-### Mijn text editor
-Er zijn veel verschillende text editors/IDE's. Een aantal bekende voorbeelden zijn VSCode, Sublime Text en Brackets. Ik gebruik sinds kort WebStorm als texteditor. Hiervoor gebruikte ik PHPStorm, maar omdat ik nu meer met JavaScript dan PHP werk ben ik overgestapt naar WebStorm. Ik wilde toch wel bij IntelliJ blijven, omdat ik deze software erg fijn vind werken, en omdat er veel aanpassings mogelijkheden zijn.
+### VS Code
+Visual Studio Code is een van de meest gebruikte text editors. Hierdoor zijn er veel ondersteuningen voor de editor, zoals 
+verschillende thema's en plug-ins. VS Code onderscheid zich van andere editors door dat de applicatie heel licht is, waardoor de 
+editor snel draait. Ook zijn er vele aanpassingen mogelijk waardoor het coderen makkelijker wordt gemaakt, bijvoorbeeld met 
+beautify plugins en code highlighting. Het kent ook een groot aantal codetalen, waardoor iedereen er wel mee overweg kan.
+
+### Brackets
+Brackets is een andere veelgebruikte code editor. Deze editor wordt veel gebruikt door beginnende codeurs, omdat de UI vrij simpel is.
+Ook is er een live preview beschikbaar, waardoor veranderingen in de HTML en CSS makkelijk en snel te zien zijn. De editor heeft ook
+vele aanpassings mogelijkheden, zoals verschillende handige plugins als beatufiers en HTML skelettons. Ook zijn er vele thema's beschikbaar.
+
+### WebStorm 
+Ik gebruik sinds kort WebStorm als texteditor. Dit omdat WebStorm beschikt over een groot aantal thema's en plugins.
+Webstorm is heel gebruiksvriendelijk, omdat de mappenstructuur heel overzichtelijk is en de alle instellingen, zoals de hoeveelheid ingesprongen tabs en de font van de code, makkelijk aan te passen zijn.
+Ook is er een implementatie van Git, waardoor het versiebeheer een stuk makkelijker wordt.
+Hiervoor gebruikte ik PHPStorm, maar omdat ik nu meer met JavaScript dan PHP werk ben ik overgestapt naar WebStorm. Ik wilde toch wel bij IntelliJ blijven, omdat ik deze software erg fijn vind werken, en omdat er veel aanpassings mogelijkheden zijn.
 
 ### Themas's 
 Het is mogelijk om binnen een text editor een thema naar voorkeur te kiezen, dit zodat de code en de achtergrond meer contrast hebben zodat het fijner is om te coderen. Zelf gebruik ik Darcula als thema voor mijn code editor. Dit is de standaard dark-mode theme voor WebStorm en ik vind het erg fijn werken.
